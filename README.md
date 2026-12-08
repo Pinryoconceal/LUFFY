@@ -223,6 +223,7 @@ LUFFY/
 - [ ] **luffy/verl/verl/trainer/main_ppo.py:71** - Add proper error handling and validation
 - [ ] **luffy/verl/verl/trainer/ppo/ray_trainer.py:129** - add other ways to estimate advantages
 - [ ] **luffy/verl/verl/trainer/ppo/ray_trainer.py:207** - add response length
+- [ ] **luffy/verl/verl/trainer/ppo/ray_trainer.py:330** - support each role have individual ray_worker_group_cls,
 - [ ] **luffy/verl/verl/trainer/ppo/ray_trainer.py:379** - we have to make sure the batch size is divisible by the dp size
 - [ ] **luffy/verl/verl/trainer/ppo/ray_trainer.py:632** - check path
 - [ ] **luffy/verl/verl/trainer/ppo/ray_trainer.py:667** - from remote not implemented yet
